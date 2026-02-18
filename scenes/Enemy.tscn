@@ -1,0 +1,66 @@
+[gd_scene load_steps=9 format=3 uid="uid://pgcelqg4vfun"]
+
+[ext_resource type="Script" uid="uid://xmuwb8a17gx1" path="res://scripts/Enemy.gd" id="1"]
+[ext_resource type="SpriteFrames" uid="uid://ctyrewmh5w1l0" path="res://scenes/Enemy.tres" id="2_55jtl"]
+
+[sub_resource type="CapsuleShape2D" id="1"]
+radius = 31.0
+height = 90.0
+
+[sub_resource type="Gradient" id="Gradient_55jtl"]
+offsets = PackedFloat32Array(0, 0.007246377, 0.014492754, 0.8623189)
+colors = PackedColorArray(0.6956522, 0.6956522, 0.6956522, 1, 0.5314801, 0.12860909, 0.12860815, 1, 1, 1, 1, 1, 0.49424517, 1.4018082e-06, 2.4065375e-07, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_mpr68"]
+gradient = SubResource("Gradient_55jtl")
+width = 39
+height = 26
+fill = 1
+fill_from = Vector2(0.8069307, 0.14574257)
+fill_to = Vector2(1, 0.054653462)
+
+[sub_resource type="Curve" id="Curve_55jtl"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_mpr68"]
+width = 254
+curve = SubResource("Curve_55jtl")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_ft8do"]
+particle_flag_disable_z = true
+angle_min = 1.0728835e-05
+angle_max = 360.00003
+direction = Vector3(0, -1, 0)
+spread = 98.4
+initial_velocity_min = 150.0
+initial_velocity_max = 300.0
+gravity = Vector3(0, 980, 0)
+scale_min = 0.099999994
+scale_max = 0.19999999
+scale_curve = SubResource("CurveTexture_mpr68")
+
+[node name="Enemy" type="CharacterBody2D" groups=["enemy"]]
+script = ExtResource("1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(4, -28)
+shape = SubResource("1")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(4, -32)
+scale = Vector2(2.0709808, 2.3554718)
+sprite_frames = ExtResource("2_55jtl")
+animation = &"ronin_run_1"
+autoplay = "ronin_idle_1"
+offset = Vector2(0, -8)
+
+[node name="BloodEffect" type="GPUParticles2D" parent="."]
+position = Vector2(9, -121)
+emitting = false
+amount = 32
+texture = SubResource("GradientTexture2D_mpr68")
+lifetime = 0.6
+one_shot = true
+explosiveness = 1.0
+process_material = SubResource("ParticleProcessMaterial_ft8do")

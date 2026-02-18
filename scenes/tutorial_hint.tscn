@@ -1,0 +1,52 @@
+[gd_scene load_steps=3 format=3 uid="uid://nuf5tbxvymp4"]
+
+[ext_resource type="Script" uid="uid://p56nk8msylpo" path="res://scenes/tutorial_hint.gd" id="1_52vnw"]
+[ext_resource type="FontFile" uid="uid://d2t5co5roghv2" path="res://FONTS/BoldPixels.ttf" id="2_i4muy"]
+
+[node name="TutorialHint" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_52vnw")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 87.0
+offset_top = 629.0
+offset_right = 1139.0
+offset_bottom = 700.0
+grow_horizontal = 2
+
+[node name="Label" type="Label" parent="Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_i4muy")
+theme_override_font_sizes/font_size = 18
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ContinueButton" type="Button" parent="Panel"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 13.55
+anchor_top = 1.0
+anchor_right = 13.55
+anchor_bottom = 1.0
+offset_left = -13788.601
+offset_top = -50.0
+offset_right = -13728.601
+offset_bottom = -19.0
+text = "Fechar tutorial"

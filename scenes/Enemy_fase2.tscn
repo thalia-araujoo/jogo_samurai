@@ -1,0 +1,62 @@
+[gd_scene load_steps=9 format=3 uid="uid://ci5lg0ybmcnbc"]
+
+[ext_resource type="Script" uid="uid://xmuwb8a17gx1" path="res://scripts/Enemy.gd" id="1_8dyue"]
+[ext_resource type="SpriteFrames" uid="uid://crf67bps0nxf7" path="res://scenes/Enemy_fase2.tres" id="2_8dyue"]
+
+[sub_resource type="CapsuleShape2D" id="1"]
+radius = 22.0
+height = 94.0
+
+[sub_resource type="Gradient" id="Gradient_8dyue"]
+offsets = PackedFloat32Array(0, 0.007246377, 0.8695652, 0.9927536)
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1, 0.65882355, 0.09803922, 0.10980392, 1, 0.43266028, 0.06438397, 0.07211004, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_5nh2m"]
+gradient = SubResource("Gradient_8dyue")
+width = 39
+height = 26
+fill = 1
+
+[sub_resource type="Curve" id="Curve_8dyue"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_5nh2m"]
+curve = SubResource("Curve_8dyue")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_xua0h"]
+particle_flag_disable_z = true
+direction = Vector3(0, -1, 0)
+spread = 103.2
+initial_velocity_min = 150.0
+initial_velocity_max = 300.0
+gravity = Vector3(0, 980, 0)
+scale_min = 0.099999994
+scale_max = 0.099999994
+scale_curve = SubResource("CurveTexture_5nh2m")
+
+[node name="Enemy" type="CharacterBody2D" groups=["enemy"]]
+position = Vector2(1, 1)
+script = ExtResource("1_8dyue")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-1, 9)
+shape = SubResource("1")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -39.999996)
+scale = Vector2(1.4, 1.728)
+sprite_frames = ExtResource("2_8dyue")
+animation = &"ronin_atk_1"
+autoplay = "ronin_idle_1"
+offset = Vector2(0, -8)
+
+[node name="BloodEffect" type="GPUParticles2D" parent="."]
+position = Vector2(-5, 2)
+emitting = false
+amount = 32
+texture = SubResource("GradientTexture2D_5nh2m")
+lifetime = 0.6
+one_shot = true
+explosiveness = 1.0
+process_material = SubResource("ParticleProcessMaterial_xua0h")

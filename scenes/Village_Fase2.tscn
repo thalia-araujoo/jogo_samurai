@@ -1,0 +1,90 @@
+[gd_scene load_steps=15 format=3 uid="uid://c51wrewjhhv8v"]
+
+[ext_resource type="Script" uid="uid://c6kktd4sdlmcl" path="res://scripts/Village_Fase2.gd" id="1_nilfl"]
+[ext_resource type="Texture2D" uid="uid://bjeya4wldktsf" path="res://assets/backgrounds/Aldeia abandonada sob névoa e escuridão.png" id="2_nilfl"]
+[ext_resource type="PackedScene" uid="uid://booap5bl11sr2" path="res://scenes/Player.tscn" id="3_fstgq"]
+[ext_resource type="PackedScene" uid="uid://c6rpddhu341xt" path="res://scenes/HUD.tscn" id="4_47856"]
+[ext_resource type="PackedScene" path="res://scenes/Audio.tscn" id="5_kdo80"]
+[ext_resource type="Script" uid="uid://bbsbms8km7esv" path="res://scenes/dojo_door2.gd" id="6_nilfl"]
+[ext_resource type="AudioStream" uid="uid://b0tmyra8ypjuv" path="res://sounds/dojo_door_close.wav" id="7_s0x6w"]
+[ext_resource type="AudioStream" uid="uid://b5wpc6ttriteq" path="res://sounds/delosound-dark-ambient-soundscape-dreamscape-442836.mp3" id="8_nilfl"]
+[ext_resource type="AudioStream" uid="uid://c3mc27x0clw5p" path="res://sounds/ambient.mp3" id="9_qe7ys"]
+[ext_resource type="PackedScene" uid="uid://cd7auty7qrc4s" path="res://scenes/inventory_ui.tscn" id="10_1aun8"]
+[ext_resource type="PackedScene" uid="uid://nuf5tbxvymp4" path="res://scenes/tutorial_hint.tscn" id="11_fstgq"]
+
+[sub_resource type="RectangleShape2D" id="1"]
+size = Vector2(1653.5, 27)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hnppt"]
+size = Vector2(142.5, 242.125)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fstgq"]
+size = Vector2(19.5, 866)
+
+[node name="World" type="Node2D"]
+position = Vector2(3, 0)
+script = ExtResource("1_nilfl")
+
+[node name="BG" type="Sprite2D" parent="." groups=["enemy"]]
+position = Vector2(783, 403)
+scale = Vector2(1.03971, 0.845703)
+texture = ExtResource("2_nilfl")
+
+[node name="Ground" type="StaticBody2D" parent="."]
+position = Vector2(640, 520)
+
+[node name="GroundCol" type="CollisionShape2D" parent="Ground"]
+position = Vector2(141, 52)
+shape = SubResource("1")
+
+[node name="Player" parent="." instance=ExtResource("3_fstgq")]
+position = Vector2(247, 510)
+
+[node name="HUD" parent="." instance=ExtResource("4_47856")]
+
+[node name="Audio" parent="." instance=ExtResource("5_kdo80")]
+
+[node name="HitParticles" type="GPUParticles2D" parent="."]
+emitting = false
+amount = 18
+lifetime = 0.25
+one_shot = true
+explosiveness = 1.0
+
+[node name="DojoDoor" type="Node2D" parent="."]
+script = ExtResource("6_nilfl")
+
+[node name="Area2D" type="Area2D" parent="DojoDoor"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DojoDoor/Area2D"]
+position = Vector2(1496, 447)
+shape = SubResource("RectangleShape2D_hnppt")
+
+[node name="DoorSound" type="AudioStreamPlayer2D" parent="DojoDoor"]
+stream = ExtResource("7_s0x6w")
+
+[node name="WorldMusic" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("8_nilfl")
+volume_db = 10.0
+autoplay = true
+
+[node name="WorldAmbience" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("9_qe7ys")
+volume_db = -20.0
+autoplay = true
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="InventoryUI" parent="CanvasLayer" instance=ExtResource("10_1aun8")]
+
+[node name="TutorialHint" parent="CanvasLayer" instance=ExtResource("11_fstgq")]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(1576.5, 404)
+shape = SubResource("RectangleShape2D_fstgq")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(-1.25, 395)
+shape = SubResource("RectangleShape2D_fstgq")

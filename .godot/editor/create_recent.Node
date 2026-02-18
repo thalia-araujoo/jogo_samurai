@@ -1,0 +1,15 @@
+VideoStreamPlayer
+GPUParticles2D
+TextureRect
+Button
+CanvasLayer
+AnimationPlayer
+ColorRect
+Control
+TextureButton
+CollisionShape2D
+StaticBody2D
+Node2D
+Label
+Panel
+AudioStreamPlayer

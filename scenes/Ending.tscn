@@ -1,0 +1,55 @@
+[gd_scene load_steps=3 format=3 uid="uid://bix6cawogjx4w"]
+
+[ext_resource type="Texture2D" uid="uid://dw3l74j47sliu" path="res://assets/backgrounds/menu_bg.png" id="1"]
+[ext_resource type="Script" uid="uid://b4in7waqln5hw" path="res://scenes/ending.gd" id="1_4xsa7"]
+
+[node name="Ending" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_4xsa7")
+
+[node name="BG" type="TextureRect" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("1")
+stretch_mode = 4
+
+[node name="Overlay" type="ColorRect" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0, 0, 0, 0.65)
+
+[node name="Center" type="CenterContainer" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="VBox" type="VBoxContainer" parent="Center"]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="Label" type="Label" parent="Center/VBox"]
+layout_mode = 2
+text = "Você caiu em batalha."
+horizontal_alignment = 1
+
+[node name="Hint" type="Label" parent="Center/VBox"]
+layout_mode = 2
+text = "Tem coragem de enfrentá-lo outra vez? "
+horizontal_alignment = 1
+
+[node name="BtnRetry" type="Button" parent="Center/VBox"]
+layout_mode = 2
+text = "Reiniciar
+"
+
+[node name="BtnQuit" type="Button" parent="Center/VBox"]
+layout_mode = 2
+text = "Desistir"

@@ -1,0 +1,106 @@
+[gd_scene load_steps=17 format=3 uid="uid://bujqihlyp0ps0"]
+
+[ext_resource type="Script" uid="uid://ddboo50si1bim" path="res://dojo.gd" id="1_uhqfp"]
+[ext_resource type="Texture2D" uid="uid://cbkaise48v6ll" path="res://assets/backgrounds/Templo sombrio sob a lua cheia.png" id="2_uhqfp"]
+[ext_resource type="Script" uid="uid://8vdugy14ccgv" path="res://scripts/CameraLimiter.gd" id="3_jh1on"]
+[ext_resource type="Script" uid="uid://kluus16sn2ve" path="res://scripts/DojoManager_Fase2.gd" id="3_qestr"]
+[ext_resource type="PackedScene" uid="uid://ci5lg0ybmcnbc" path="res://scenes/Enemy_fase2.tscn" id="4_40r8v"]
+[ext_resource type="PackedScene" uid="uid://b6irkc7ui8cfx" path="res://scenes/Boss_Fase2.tscn" id="5_nhn1t"]
+[ext_resource type="PackedScene" uid="uid://c6rpddhu341xt" path="res://scenes/HUD.tscn" id="6_rbh12"]
+[ext_resource type="AudioStream" uid="uid://b5wpc6ttriteq" path="res://sounds/delosound-dark-ambient-soundscape-dreamscape-442836.mp3" id="7_uhqfp"]
+[ext_resource type="AudioStream" uid="uid://cguo0eriw3rhq" path="res://sounds/sigmamusicart-tension-background-music-460023.mp3" id="8_2d8tc"]
+[ext_resource type="AudioStream" uid="uid://ddr1cyy6fj0m8" path="res://sounds/564920__audeption__flawless-victory-game-over-deep-voice.wav" id="9_vxvtx"]
+[ext_resource type="AudioStream" uid="uid://b8x1kioe64yw0" path="res://sounds/universfield-game-over-deep-male-voice-clip-352695.mp3" id="10_7j0xb"]
+[ext_resource type="PackedScene" uid="uid://cd7auty7qrc4s" path="res://scenes/inventory_ui.tscn" id="11_nhn1t"]
+[ext_resource type="PackedScene" uid="uid://nuf5tbxvymp4" path="res://scenes/tutorial_hint.tscn" id="12_40r8v"]
+[ext_resource type="PackedScene" uid="uid://2q4wisaf03eg" path="res://scenes/victory_overlay.tscn" id="13_oopoh"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rafpj"]
+size = Vector2(1450.25, 333.125)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_40r8v"]
+size = Vector2(96, 863)
+
+[node name="Dojo" type="Node2D"]
+script = ExtResource("1_uhqfp")
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(715, 434.00003)
+scale = Vector2(0.931641, 0.847656)
+texture = ExtResource("2_uhqfp")
+script = ExtResource("3_jh1on")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+
+[node name="Floor" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor"]
+position = Vector2(697.875, 701.438)
+shape = SubResource("RectangleShape2D_rafpj")
+
+[node name="PlayerSpawn" type="Marker2D" parent="."]
+position = Vector2(139, 431)
+
+[node name="EnemySpawn" type="Marker2D" parent="."]
+position = Vector2(783, 427)
+
+[node name="BossSpawn" type="Marker2D" parent="."]
+position = Vector2(1004, 471)
+
+[node name="DojoManager" type="Node" parent="."]
+script = ExtResource("3_qestr")
+enemy_scene = ExtResource("4_40r8v")
+boss_scene = ExtResource("5_nhn1t")
+
+[node name="HUD" parent="." instance=ExtResource("6_rbh12")]
+
+[node name="Fade" type="ColorRect" parent="."]
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0, 0, 0, 0)
+
+[node name="WorldMusic" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("7_uhqfp")
+volume_db = -8.0
+autoplay = true
+
+[node name="BossMusic" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("8_2d8tc")
+volume_db = -20.0
+
+[node name="VictorySound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("9_vxvtx")
+
+[node name="GameOverSound" type="AudioStreamPlayer" parent="." groups=["gameover_sound"]]
+stream = ExtResource("10_7j0xb")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="InventoryUI" parent="CanvasLayer" instance=ExtResource("11_nhn1t")]
+
+[node name="TutorialHint" parent="CanvasLayer" instance=ExtResource("12_40r8v")]
+
+[node name="SkipDialog" type="Button" parent="CanvasLayer"]
+offset_left = 1147.0
+offset_top = 40.0
+offset_right = 1257.0
+offset_bottom = 90.0
+text = "Pular"
+
+[node name="VictoryOverlay" parent="CanvasLayer" instance=ExtResource("13_oopoh")]
+offset_left = -26.0
+offset_top = 19.0
+offset_right = 591.0
+offset_bottom = 556.0
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(1474, 438)
+shape = SubResource("RectangleShape2D_40r8v")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(-42, 438)
+shape = SubResource("RectangleShape2D_40r8v")
+
+[connection signal="finished" from="BossMusic" to="DojoManager" method="_on_boss_music_finished"]

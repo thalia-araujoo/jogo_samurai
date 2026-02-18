@@ -1,0 +1,172 @@
+ea4bc82a6ad023ab7ee23ee620429895
+::res://::1770826486
+dojo.gd::GDScript::-1::1770411136::0::1::::<>Node2D<>::
+dojo_manager.gd::GDScript::-1::1770820148::0::1::::<>Node<>::
+README.txt::TextFile::-1::1770239304::0::1::::<><>::
+speech_bubble.gd::GDScript::-1::1770587662::0::1::::<>Control<>::
+::res://assets/::1770229189
+::res://assets/backgrounds/::1770672106
+Aldeia abandonada sob névoa e escuridão.png::CompressedTexture2D::3027836552945092373::1770671331::1770826492::1::::<><>::
+menu_bg.png::CompressedTexture2D::8761945758996581568::1770239302::1770826491::1::::<><>::
+Prática de espada no vilarejo samurai.png::CompressedTexture2D::3665210709934364073::1770663866::1770826492::1::::<><>::
+Samurai sob o luar em chamas (1).png::CompressedTexture2D::9212157804760868258::1770654521::1770826492::1::::<><>::
+Templo sombrio sob a lua cheia.png::CompressedTexture2D::4863689227878179669::1770672105::1770826491::1::::<><>::
+Village_bg.png::CompressedTexture2D::2289786647316596304::1770566385::1770826491::1::::<><>::
+::res://assets/backgrounds/dojo/::1770645335
+dojo_bg.png.jpg::CompressedTexture2D::1697904706661416779::1770395608::1770826493::1::::<><>::
+japanese3.jpg::CompressedTexture2D::4105391660518595810::1770645334::1770826493::1::::<><>::
+::res://assets/sfx/::1770229203
+boss.wav::AudioStreamWAV::670472193471946104::1770239302::1770826493::1::::<><>::
+dash.wav::AudioStreamWAV::5436419894695280239::1770239302::1770826493::1::::<><>::
+hit.wav::AudioStreamWAV::4572324423325689674::1770239302::1770826493::1::::<><>::
+select.wav::AudioStreamWAV::1642588055945541952::1770239302::1770826493::1::::<><>::
+swing.wav::AudioStreamWAV::4995060418057412117::1770239302::1770826493::1::::<><>::
+::res://assets/sprites/::1770394796
+::res://assets/sprites/boss/::1770820792
+::res://assets/sprites/boss/FREE_Samurai 2D Pixel Art v1.2/::1770391116
+License.txt::TextFile::-1::1770391116::0::1::::<><>::
+Preview.png::CompressedTexture2D::6464515699409288187::1770391116::1770826491::1::::<><>::
+::res://assets/sprites/boss/FREE_Samurai 2D Pixel Art v1.2/Sprites/::1770391116
+ATTACK 1.png::CompressedTexture2D::8137514073582414392::1770391116::1770826491::1::::<><>::
+HURT.png::CompressedTexture2D::8345754423353154192::1770391116::1770826491::1::::<><>::
+IDLE.png::CompressedTexture2D::6734529131250058238::1770391116::1770826491::1::::<><>::
+RUN.png::CompressedTexture2D::6396861042457177519::1770391116::1770826491::1::::<><>::
+::res://assets/sprites/boss/Samurai/::1770820792
+Attack_1.png::CompressedTexture2D::1620824896927889107::1770820792::1770826491::1::::<><>::
+Attack_2.png::CompressedTexture2D::7969695236830634124::1770820792::1770826491::1::::<><>::
+Attack_3.png::CompressedTexture2D::3630608167662199973::1770820792::1770826491::1::::<><>::
+Dead.png::CompressedTexture2D::2354260109282311955::1770820792::1770826491::1::::<><>::
+Hurt.png::CompressedTexture2D::6868854254949428609::1770820792::1770826490::1::::<><>::
+Idle.png::CompressedTexture2D::620007723151297410::1770820792::1770826490::1::::<><>::
+Jump.png::CompressedTexture2D::5618318383248634464::1770820792::1770826490::1::::<><>::
+Protection.png::CompressedTexture2D::8674224264131340892::1770820792::1770826490::1::::<><>::
+Run.png::CompressedTexture2D::2187242803907122503::1770820792::1770826490::1::::<><>::
+Walk.png::CompressedTexture2D::7090995010517205031::1770820792::1770826492::1::::<><>::
+::res://assets/sprites/enemy/::1770389978
+::res://assets/sprites/enemy/FREE_Adventurer 2D Pixel Art/::1770389954
+License.txt::TextFile::-1::1770389954::0::1::::<><>::
+::res://assets/sprites/enemy/FREE_Adventurer 2D Pixel Art/Sprites/::1770389954
+::res://assets/sprites/enemy/FREE_Adventurer 2D Pixel Art/Sprites/ATTACK 1/::1770389954
+attack1_down.png::CompressedTexture2D::5072334322023691312::1770389954::1770826492::1::::<><>::
+attack1_left.png::CompressedTexture2D::7369126927213850489::1770389954::1770826492::1::::<><>::
+attack1_right.png::CompressedTexture2D::2358888362467289090::1770389954::1770826492::1::::<><>::
+attack1_up.png::CompressedTexture2D::4428283215041827276::1770389954::1770826492::1::::<><>::
+::res://assets/sprites/enemy/FREE_Adventurer 2D Pixel Art/Sprites/ATTACK 2/::1770389954
+attack2_down.png::CompressedTexture2D::6256681748933514435::1770389954::1770826492::1::::<><>::
+attack2_left.png::CompressedTexture2D::8989109402650773974::1770389954::1770826492::1::::<><>::
+attack2_right.png::CompressedTexture2D::653249857682803645::1770389954::1770826492::1::::<><>::
+attack2_up.png::CompressedTexture2D::5514119737553878638::1770389954::1770826492::1::::<><>::
+::res://assets/sprites/enemy/FREE_Adventurer 2D Pixel Art/Sprites/IDLE/::1770389954
+idle_down.png::CompressedTexture2D::7149744902362328592::1770389954::1770826492::1::::<><>::
+idle_left.png::CompressedTexture2D::4939267994410969218::1770389954::1770826492::1::::<><>::
+idle_right.png::CompressedTexture2D::3304082878366270072::1770389954::1770826492::1::::<><>::
+idle_up.png::CompressedTexture2D::9041462975359576233::1770389954::1770826492::1::::<><>::
+::res://assets/sprites/enemy/FREE_Adventurer 2D Pixel Art/Sprites/RUN/::1770389954
+run_down.png::CompressedTexture2D::2351471926781743208::1770389954::1770826492::1::::<><>::
+run_left.png::CompressedTexture2D::3738577095878902400::1770389954::1770826492::1::::<><>::
+run_right.png::CompressedTexture2D::3751027216779720148::1770389954::1770826492::1::::<><>::
+run_up.png::CompressedTexture2D::3933807316706675305::1770389954::1770826492::1::::<><>::
+::res://assets/sprites/player/::1770230262
+hengon_atk_1.png::CompressedTexture2D::9093094419970260913::1770239302::1770826490::1::::<><>::
+hengon_atk_2.png::CompressedTexture2D::6036103645224727830::1770239302::1770826490::1::::<><>::
+hengon_atk_3.png::CompressedTexture2D::1346543033043087906::1770239302::1770826490::1::::<><>::
+hengon_atk_4.png::CompressedTexture2D::8911968535840015772::1770239302::1770826490::1::::<><>::
+hengon_idle_1.png::CompressedTexture2D::4065623980657588807::1770239302::1770826490::1::::<><>::
+hengon_idle_2.png::CompressedTexture2D::4323033723743420354::1770239302::1770826490::1::::<><>::
+hengon_idle_3.png::CompressedTexture2D::2820796499264819937::1770239302::1770826490::1::::<><>::
+hengon_idle_4.png::CompressedTexture2D::7248654003991857603::1770239302::1770826490::1::::<><>::
+hengon_run_1.png::CompressedTexture2D::3947939396240250271::1770239302::1770826490::1::::<><>::
+hengon_run_2.png::CompressedTexture2D::7043740357395896832::1770239302::1770826490::1::::<><>::
+hengon_run_3.png::CompressedTexture2D::2727496528070484533::1770239302::1770826490::1::::<><>::
+hengon_run_4.png::CompressedTexture2D::1455566195936532590::1770239302::1770826490::1::::<><>::
+::res://assets/sprites/player/Fire_Warrior/::1770675582
+Fire_WarriorAttack1.png::CompressedTexture2D::3915731367486559278::1770230262::1770826492::1::::<><>::
+Fire_WarriorAttack2.png::CompressedTexture2D::396186857597367494::1770230262::1770826492::1::::<><>::
+Fire_WarriorAttack3.png::CompressedTexture2D::6213866559054190047::1770230262::1770826492::1::::<><>::
+Fire_WarriorBlock.png::CompressedTexture2D::3161233045038566495::1770230262::1770826492::1::::<><>::
+Fire_WarriorCrouch.png::CompressedTexture2D::1217438105879517110::1770230262::1770826492::1::::<><>::
+Fire_WarriorCrouchAttack.png::CompressedTexture2D::1657188183166543076::1770230262::1770826492::1::::<><>::
+Fire_WarriorDash.png::CompressedTexture2D::736928420558451122::1770230262::1770826490::1::::<><>::
+Fire_WarriorDeath.png::CompressedTexture2D::6722809726275727713::1770230262::1770826490::1::::<><>::
+Fire_WarriorFall.png::CompressedTexture2D::5793353167968251475::1770230262::1770826490::1::::<><>::
+Fire_WarriorFireSword-Sheet.png::CompressedTexture2D::8813956891279755285::1770675581::1770826491::1::::<><>::
+Fire_WarriorHit.png::CompressedTexture2D::4386197755801900555::1770230262::1770826490::1::::<><>::
+Fire_WarriorIdle.png::CompressedTexture2D::7284332855809617369::1770230262::1770826490::1::::<><>::
+Fire_WarriorIdleBlock.png::CompressedTexture2D::4106178924646336543::1770230262::1770826490::1::::<><>::
+Fire_WarriorJump.png::CompressedTexture2D::6059719383699452960::1770230262::1770826490::1::::<><>::
+Fire_WarriorJumpAttack.png::CompressedTexture2D::7773741591362910379::1770230262::1770826490::1::::<><>::
+Fire_WarriorJumpToFall.png::CompressedTexture2D::6945694858200184455::1770230262::1770826490::1::::<><>::
+Fire_WarriorLadder.png::CompressedTexture2D::3124550966293132668::1770230262::1770826490::1::::<><>::
+Fire_WarriorRoll.png::CompressedTexture2D::1180946651935264264::1770230262::1770826490::1::::<><>::
+Fire_WarriorRun.png::CompressedTexture2D::7284703612242633588::1770230262::1770826490::1::::<><>::
+Fire_WarriorSlider.png::CompressedTexture2D::5485644951967952510::1770230262::1770826490::1::::<><>::
+Fire_WarriorSpell2.png::CompressedTexture2D::4290136528512873903::1770230262::1770826490::1::::<><>::
+Fire_WarriorSpell.png::CompressedTexture2D::4588375779619576138::1770230262::1770826490::1::::<><>::
+Fire_WarriorTransformation.png::CompressedTexture2D::2867863761797502043::1770230262::1770826490::1::::<><>::
+Fire_WarriorWalk.png::CompressedTexture2D::6834533552556778792::1770230262::1770826490::1::::<><>::
+Fire_WarriorWallClimb.png::CompressedTexture2D::5390234157758337071::1770230262::1770826490::1::::<><>::
+Fire_WarriorWallHang.png::CompressedTexture2D::8399072967704672744::1770230262::1770826490::1::::<><>::
+::res://FONTS/::1770659960
+BoldPixels.ttf::FontFile::9095409870466507057::1770659960::1770826490::1::::<><>::
+DungeonFont.ttf::FontFile::6986747107685857555::1770659877::1770826490::1::::<><>::
+::res://scenes/::1770823989
+Audio.tscn::PackedScene::-1::1770239304::0::1::::<><>::res://scripts/Audio.gd
+Boss.tres::SpriteFrames::4583845291530202832::1770820956::0::1::::<><>::uid://dn64wycunpqya::::res://assets/sprites/boss/FREE_Samurai 2D Pixel Art v1.2/Sprites/ATTACK 1.png<>uid://dq50mdtd43vdg::::res://assets/sprites/boss/FREE_Samurai 2D Pixel Art v1.2/Sprites/HURT.png<>uid://c27iyf03bvela::::res://assets/sprites/boss/FREE_Samurai 2D Pixel Art v1.2/Sprites/IDLE.png<>uid://cxexmp81ha1vn::::res://assets/sprites/boss/FREE_Samurai 2D Pixel Art v1.2/Sprites/RUN.png
+Boss.tscn::PackedScene::4255932518727159245::1770589191::0::1::::<><>::uid://bg6al3qtpqkw8::::res://scripts/Boss.gd<>uid://dn64wycunpqya::::res://assets/sprites/boss/FREE_Samurai 2D Pixel Art v1.2/Sprites/ATTACK 1.png<>uid://dq50mdtd43vdg::::res://assets/sprites/boss/FREE_Samurai 2D Pixel Art v1.2/Sprites/HURT.png<>uid://c27iyf03bvela::::res://assets/sprites/boss/FREE_Samurai 2D Pixel Art v1.2/Sprites/IDLE.png<>uid://cxexmp81ha1vn::::res://assets/sprites/boss/FREE_Samurai 2D Pixel Art v1.2/Sprites/RUN.png
+Boss_Fase2.tres::SpriteFrames::4577089900879403086::1770822919::0::1::::<><>::uid://xde0qenvswhn::::res://assets/sprites/boss/Samurai/Attack_1.png<>uid://dlstyl5de0ae3::::res://assets/sprites/boss/Samurai/Attack_2.png<>uid://bryxt6rnxjk4l::::res://assets/sprites/boss/Samurai/Attack_3.png<>uid://8sok471sc8p8::::res://assets/sprites/boss/Samurai/Dead.png<>uid://c44la5c7valhx::::res://assets/sprites/boss/Samurai/Hurt.png<>uid://i3lo3y0y5pyg::::res://assets/sprites/boss/Samurai/Idle.png<>uid://6frtmiqxgsr4::::res://assets/sprites/boss/Samurai/Run.png<>uid://c8a6wfq8a7pvb::::res://assets/sprites/boss/Samurai/Walk.png
+Boss_Fase2.tscn::PackedScene::4579840060721802321::1770823808::0::1::::<><>::uid://bg6al3qtpqkw8::::res://scripts/Boss.gd<>uid://b6hgaciq5ciq5::::res://scenes/Boss_Fase2.tres
+Dojo01.tscn::PackedScene::4286434040093940949::1770752074::0::1::::<><>::uid://djvoraj1avtdm::::res://scripts/World.gd<>uid://7vgpl8khaxae::::res://assets/backgrounds/Village_bg.png<>uid://booap5bl11sr2::::res://scenes/Player.tscn<>uid://c6rpddhu341xt::::res://scenes/HUD.tscn<>res://scenes/Audio.tscn<>uid://b0tmyra8ypjuv::::res://sounds/dojo_door_close.wav<>uid://bsd5u53ikwhjo::::res://scenes/dojo_door.gd<>uid://cns58aokr2y1u::::res://sounds/music.mp3<>uid://c3mc27x0clw5p::::res://sounds/ambient.mp3
+dojo.tscn::PackedScene::5832273214334867030::1770820416::0::1::::<><>::uid://ddboo50si1bim::::res://dojo.gd<>uid://ygqiijk8hh0v::::res://assets/backgrounds/dojo/dojo_bg.png.jpg<>uid://cq3pgtrdibm57::::res://dojo_manager.gd<>uid://pgcelqg4vfun::::res://scenes/Enemy.tscn<>uid://b1vut7k7p521n::::res://scenes/Boss.tscn<>uid://c6rpddhu341xt::::res://scenes/HUD.tscn<>uid://cns58aokr2y1u::::res://sounds/music.mp3<>uid://cguo0eriw3rhq::::res://sounds/sigmamusicart-tension-background-music-460023.mp3<>uid://ddr1cyy6fj0m8::::res://sounds/564920__audeption__flawless-victory-game-over-deep-voice.wav<>uid://b8x1kioe64yw0::::res://sounds/universfield-game-over-deep-male-voice-clip-352695.mp3
+dojo_door2.gd::GDScript::-1::1770653194::0::1::::<>Node2D<>::
+dojo_door.gd::GDScript::-1::1770651344::0::1::::<>Node2D<>::
+dojo_fase2.tscn::PackedScene::3809763100243584689::1770823989::0::1::::<><>::uid://ddboo50si1bim::::res://dojo.gd<>uid://cbkaise48v6ll::::res://assets/backgrounds/Templo sombrio sob a lua cheia.png<>uid://kluus16sn2ve::::res://scripts/DojoManager_Fase2.gd<>uid://pgcelqg4vfun::::res://scenes/Enemy.tscn<>uid://b6irkc7ui8cfx::::res://scenes/Boss_Fase2.tscn<>uid://c6rpddhu341xt::::res://scenes/HUD.tscn<>uid://b5wpc6ttriteq::::res://sounds/delosound-dark-ambient-soundscape-dreamscape-442836.mp3<>uid://cguo0eriw3rhq::::res://sounds/sigmamusicart-tension-background-music-460023.mp3<>uid://ddr1cyy6fj0m8::::res://sounds/564920__audeption__flawless-victory-game-over-deep-voice.wav<>uid://b8x1kioe64yw0::::res://sounds/universfield-game-over-deep-male-voice-clip-352695.mp3<>uid://cd7auty7qrc4s::::res://scenes/inventory_ui.tscn
+ending.gd::GDScript::-1::1770819943::0::1::::<>Control<>::
+Ending.tscn::PackedScene::2997297954134497588::1770819957::0::1::::<><>::uid://dw3l74j47sliu::::res://assets/backgrounds/menu_bg.png<>uid://b4in7waqln5hw::::res://scenes/ending.gd
+Enemy.tscn::PackedScene::1065348101041917313::1770818851::0::1::::<><>::uid://xmuwb8a17gx1::::res://scripts/Enemy.gd<>uid://cejcutvbd5s4o::::res://assets/sprites/enemy/FREE_Adventurer 2D Pixel Art/Sprites/ATTACK 1/attack1_down.png<>uid://dc8wpddaponiv::::res://assets/sprites/enemy/FREE_Adventurer 2D Pixel Art/Sprites/ATTACK 1/attack1_left.png<>uid://8uwst8gd13ic::::res://assets/sprites/enemy/FREE_Adventurer 2D Pixel Art/Sprites/ATTACK 1/attack1_right.png<>uid://b4ddgbjje1cvk::::res://assets/sprites/enemy/FREE_Adventurer 2D Pixel Art/Sprites/ATTACK 1/attack1_up.png<>uid://c84nivtkadknw::::res://assets/sprites/enemy/FREE_Adventurer 2D Pixel Art/Sprites/IDLE/idle_down.png<>uid://ccmva0x2ie00m::::res://assets/sprites/enemy/FREE_Adventurer 2D Pixel Art/Sprites/IDLE/idle_left.png<>uid://bncr06gom4ujo::::res://assets/sprites/enemy/FREE_Adventurer 2D Pixel Art/Sprites/IDLE/idle_right.png<>uid://d120tr2sc7tyn::::res://assets/sprites/enemy/FREE_Adventurer 2D Pixel Art/Sprites/IDLE/idle_up.png<>uid://8rcntlovr32k::::res://assets/sprites/enemy/FREE_Adventurer 2D Pixel Art/Sprites/RUN/run_down.png<>uid://bti823isc6mlc::::res://assets/sprites/enemy/FREE_Adventurer 2D Pixel Art/Sprites/RUN/run_left.png<>uid://btpa4t8pts7oy::::res://assets/sprites/enemy/FREE_Adventurer 2D Pixel Art/Sprites/RUN/run_right.png<>uid://bwbth46qhmsib::::res://assets/sprites/enemy/FREE_Adventurer 2D Pixel Art/Sprites/RUN/run_up.png
+HUD.tscn::PackedScene::6984706223588411761::1770663247::0::1::::<><>::uid://btektxxrwk2ot::::res://scripts/HUD.gd<>uid://c4fp6cfj0851p::::res://ui/bar_bg.png<>uid://bqw1741myy0nd::::res://ui/bar_fill_hp.png<>uid://cl6p00vh3e4ff::::res://ui/bar_fill_st.png<>uid://d2t5co5roghv2::::res://FONTS/BoldPixels.ttf<>uid://clovpx5vf2rcn::::res://ui/bar_b.png
+inventory_ui.gd::GDScript::-1::1770819270::0::1::::<>Control<>::
+inventory_ui.tscn::PackedScene::5049504738803255164::1770814883::0::1::::<><>::uid://ba8rsg2ne6w61::::res://scenes/inventory_ui.gd<>uid://d2t5co5roghv2::::res://FONTS/BoldPixels.ttf<>uid://2wct8wc47m3b::::res://ui/icons/sword_normal.png<>uid://cqu3hhdonq32g::::res://ui/icons/sword_fire.png
+MainMenu.tscn::PackedScene::3298609278048630699::1770388587::0::1::::<><>::uid://dw3l74j47sliu::::res://assets/backgrounds/menu_bg.png<>uid://bn5vn6jowhe16::::res://scripts/MainMenu.gd<>uid://cjwh25b2tvv08::::res://scripts/Audio.gd
+Player.tscn::PackedScene::3397994147871851189::1770816546::0::1::::<><>::uid://cq8cm5xb5am85::::res://scripts/Player.gd<>uid://ct6dh8psbeumo::::res://scenes/player_normal.tres<>uid://joe2t2jm0m1l::::res://scenes/player_village.tres<>uid://db0scjaksaelp::::res://sounds/freesound_community-sword-hit-7160.mp3<>uid://dg4o5ps5j41t5::::res://sounds/dragon-studio-sword-slice-2-393845.mp3
+player_normal.tres::SpriteFrames::6170621515682279846::1770815066::0::1::::<><>::uid://bv12r2gx72xp3::::res://assets/sprites/player/Fire_Warrior/Fire_WarriorAttack1.png<>uid://fv6e0pia7ida::::res://assets/sprites/player/Fire_Warrior/Fire_WarriorAttack2.png<>uid://db1t5r7kqo8e4::::res://assets/sprites/player/Fire_Warrior/Fire_WarriorIdle.png<>uid://db11ae3qyvxwe::::res://assets/sprites/player/Fire_Warrior/Fire_WarriorRun.png
+player_village.tres::SpriteFrames::660893005784950551::1770813849::0::1::::<><>::uid://dxtst2dks8int::::res://assets/sprites/player/Fire_Warrior/Fire_WarriorFireSword-Sheet.png
+Prologue.tscn::PackedScene::7650554995014669413::1770817521::0::1::::<><>::uid://c4bbft07v61ao::::res://scripts/Prologue.gd<>uid://bshpqqspq74rt::::res://assets/backgrounds/Prática de espada no vilarejo samurai.png<>uid://d2t5co5roghv2::::res://FONTS/BoldPixels.ttf<>uid://bf8qbx0lpuysv::::res://sounds/narração.ogg
+speech_bubble.tscn::PackedScene::7799627103351090794::1770587979::0::1::::<><>::uid://bhj7you5v8wwh::::res://speech_bubble.gd
+Victory.tscn::PackedScene::1290135311888122283::1770819363::0::1::::<><>::uid://dw3l74j47sliu::::res://assets/backgrounds/menu_bg.png<>uid://d2t5co5roghv2::::res://FONTS/BoldPixels.ttf
+Village_Fase2.tscn::PackedScene::6933546874967644691::1770762401::0::1::::<><>::uid://c6kktd4sdlmcl::::res://scripts/Village_Fase2.gd<>uid://bjeya4wldktsf::::res://assets/backgrounds/Aldeia abandonada sob névoa e escuridão.png<>uid://booap5bl11sr2::::res://scenes/Player.tscn<>uid://c6rpddhu341xt::::res://scenes/HUD.tscn<>res://scenes/Audio.tscn<>uid://bbsbms8km7esv::::res://scenes/dojo_door2.gd<>uid://b0tmyra8ypjuv::::res://sounds/dojo_door_close.wav<>uid://b5wpc6ttriteq::::res://sounds/delosound-dark-ambient-soundscape-dreamscape-442836.mp3<>uid://c3mc27x0clw5p::::res://sounds/ambient.mp3<>uid://cd7auty7qrc4s::::res://scenes/inventory_ui.tscn
+::res://scripts/::1770823989
+Audio.gd::GDScript::-1::1770239302::0::1::::<>Node<>::
+Boss.gd::GDScript::-1::1770823989::0::1::::<>CharacterBody2D<>::
+DojoManager_Fase2.gd::GDScript::-1::1770653386::0::1::::<>Node<>::
+Enemy.gd::GDScript::-1::1770572604::0::1::::<>CharacterBody2D<>::
+Game.gd::GDScript::-1::1770680233::0::1::::<>Node<>::
+GameState.gd::GDScript::-1::1770818407::0::1::::<>Node<>::
+HUD.gd::GDScript::-1::1770662902::0::1::::<>CanvasLayer<>::
+MainMenu.gd::GDScript::-1::1770239304::0::1::::<>Control<>::
+Player.gd::GDScript::-1::1770820416::0::1::::<>CharacterBody2D<>::
+prologo.gd::GDScript::-1::1770656087::0::1::::<>Control<>::
+prologo.tscn::PackedScene::7441977202109878021::1770656087::0::1::::<><>::uid://dotdj81y0yrep::::res://scripts/prologo.gd<>uid://d4io5mpvr4a3s::::res://assets/backgrounds/Samurai sob o luar em chamas (1).png<>uid://b8g7ojes5furl::::res://sounds/dragon-studio-attack-theme-382730.ogg_1.ogg
+Prologue.gd::GDScript::-1::1770817406::0::1::::<>Control<>::
+Village_Fase2.gd::GDScript::-1::1770762512::0::1::::<>Node2D<>::
+World.gd::GDScript::-1::1770651823::0::1::::<>Node2D<>::
+::res://sounds/::1770672630
+564920__audeption__flawless-victory-game-over-deep-voice.wav::AudioStreamWAV::7406506516263426709::1770597034::1770826493::1::::<><>::
+ambient.mp3::AudioStreamMP3::6763072890137514555::1770570119::1770826490::1::::<><>::
+delosound-dark-ambient-soundscape-dreamscape-442836.mp3::AudioStreamMP3::4538418288364160084::1770672629::1770826490::1::::<><>::
+dojo_door_close.wav::AudioStreamWAV::4181137309366955641::1770568311::1770826493::1::::<><>::
+dragon-studio-attack-theme-382730.ogg_1.ogg::AudioStreamOggVorbis::4717007214903240677::1770592885::1770826490::1::::<><>::
+dragon-studio-sword-slice-2-393845.mp3::AudioStreamMP3::7641166496524100292::1770571860::1770826490::1::::<><>::
+freesound_community-sword-hit-7160.mp3::AudioStreamMP3::7282157289215000693::1770571678::1770826490::1::::<><>::
+music.mp3::AudioStreamMP3::5724335597340978192::1770569974::1770826490::1::::<><>::
+narração.ogg::AudioStreamOggVorbis::2806463872623216777::1770668237::1770826490::1::::<><>::
+sigmamusicart-tension-background-music-460023.mp3::AudioStreamMP3::5236156903791023682::1770593524::1770826490::1::::<><>::
+universfield-game-over-deep-male-voice-clip-352695.mp3::AudioStreamMP3::4751730153880921021::1770594640::1770826490::1::::<><>::
+::res://ui/::1770755130
+bar_b.png::CompressedTexture2D::5575123035061156701::1770422447::1770826490::1::::<><>::
+bar_bg.png::CompressedTexture2D::6819605949376371059::1770239302::1770826490::1::::<><>::
+bar_fill_hp.png::CompressedTexture2D::3556495843628157793::1770239302::1770826490::1::::<><>::
+bar_fill_st.png::CompressedTexture2D::5609871103399833379::1770239302::1770826490::1::::<><>::
+bar_fil_hp.png::CompressedTexture2D::973264764351929284::1770422428::1770826490::1::::<><>::
+::res://ui/icons/::1770758116
+sword_fire.png::CompressedTexture2D::5938863369982705756::1770757878::1770826490::1::::<><>::
+sword_normal.png::CompressedTexture2D::1940672220273064441::1770757779::1770826490::1::::<><>::

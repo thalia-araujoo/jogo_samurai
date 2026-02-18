@@ -1,0 +1,49 @@
+[gd_scene load_steps=3 format=3 uid="uid://djegyo81mdpvm"]
+
+[ext_resource type="Script" path="res://speech_bubble.gd" id="1_a8ruc"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a8ruc"]
+content_margin_left = 12.0
+content_margin_top = 8.0
+content_margin_right = 12.0
+content_margin_bottom = 8.0
+bg_color = Color(0.99558, 0.99558, 0.99558, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[node name="SpeechBubble" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_a8ruc")
+
+[node name="Panel" type="Panel" parent="."]
+modulate = Color(0.988235, 0.988235, 0.988235, 0.964706)
+layout_mode = 0
+offset_right = 366.0
+offset_bottom = 86.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_a8ruc")
+
+[node name="Label" type="Label" parent="Panel"]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.964481
+anchor_bottom = 0.930233
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 13
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+clip_text = true
+metadata/_edit_use_anchors_ = true
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+position = Vector2(60, 91)
+antialiased = true
+polygon = PackedVector2Array(0, 0, 20, 0, 10, 11)

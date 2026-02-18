@@ -1,0 +1,44 @@
+[gd_scene load_steps=4 format=3 uid="uid://dea7joqlp4xsn"]
+
+[ext_resource type="Script" uid="uid://dotdj81y0yrep" path="res://scripts/prologo.gd" id="1_l2rak"]
+[ext_resource type="Texture2D" uid="uid://d4io5mpvr4a3s" path="res://assets/backgrounds/Samurai sob o luar em chamas (1).png" id="2_b35m4"]
+[ext_resource type="AudioStream" uid="uid://b8g7ojes5furl" path="res://sounds/dragon-studio-attack-theme-382730.ogg_1.ogg" id="3_3gr5p"]
+
+[node name="prologoo" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_l2rak")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = -6.0
+offset_top = -106.0
+offset_right = 1530.0
+offset_bottom = 918.0
+texture = ExtResource("2_b35m4")
+stretch_mode = 6
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 652.0
+offset_top = 122.0
+offset_right = 700.0
+offset_bottom = 145.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_3gr5p")
+volume_db = -20.0
+autoplay = true

@@ -1,0 +1,62 @@
+[gd_scene load_steps=6 format=3 uid="uid://cd7auty7qrc4s"]
+
+[ext_resource type="Script" uid="uid://ba8rsg2ne6w61" path="res://scenes/inventory_ui.gd" id="1_iradw"]
+[ext_resource type="FontFile" uid="uid://d2t5co5roghv2" path="res://FONTS/BoldPixels.ttf" id="2_eifbp"]
+[ext_resource type="Texture2D" uid="uid://2wct8wc47m3b" path="res://ui/icons/sword_normal.png" id="3_2lmnb"]
+[ext_resource type="Texture2D" uid="uid://cqu3hhdonq32g" path="res://ui/icons/sword_fire.png" id="4_iradw"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_iradw"]
+bg_color = Color(0.176419, 0.176419, 0.176419, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.8, 0.8, 0.239216, 1)
+corner_radius_top_left = 1
+
+[node name="InventoryUI" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_iradw")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -5.0
+offset_top = 96.0
+offset_right = 186.0
+offset_bottom = 164.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_iradw")
+
+[node name="Title" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 54.0
+offset_top = 4.0
+offset_right = 126.0
+offset_bottom = 27.0
+theme_override_fonts/font = ExtResource("2_eifbp")
+text = "Inventário"
+
+[node name="GridContainer" type="GridContainer" parent="Panel"]
+layout_mode = 0
+offset_left = 21.0
+offset_top = 34.0
+offset_right = 138.0
+offset_bottom = 66.0
+columns = 2
+
+[node name="BtnNormal" type="TextureButton" parent="Panel/GridContainer"]
+layout_mode = 2
+texture_normal = ExtResource("3_2lmnb")
+
+[node name="BtnFire" type="TextureButton" parent="Panel/GridContainer"]
+layout_mode = 2
+texture_normal = ExtResource("4_iradw")

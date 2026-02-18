@@ -1,0 +1,58 @@
+[gd_scene load_steps=7 format=3 uid="uid://booap5bl11sr2"]
+
+[ext_resource type="Script" uid="uid://cq8cm5xb5am85" path="res://scripts/Player.gd" id="1"]
+[ext_resource type="SpriteFrames" uid="uid://ct6dh8psbeumo" path="res://scenes/player_normal.tres" id="2_mdl7e"]
+[ext_resource type="SpriteFrames" uid="uid://joe2t2jm0m1l" path="res://scenes/player_village.tres" id="3_qu4a1"]
+[ext_resource type="AudioStream" uid="uid://db0scjaksaelp" path="res://sounds/freesound_community-sword-hit-7160.mp3" id="6_70d11"]
+[ext_resource type="AudioStream" uid="uid://dg4o5ps5j41t5" path="res://sounds/dragon-studio-sword-slice-2-393845.mp3" id="7_cw2d6"]
+
+[sub_resource type="CapsuleShape2D" id="1"]
+radius = 21.0
+height = 98.0
+
+[node name="Player" type="CharacterBody2D" groups=["player"]]
+script = ExtResource("1")
+speed = null
+jump_velocity = null
+gravity = null
+coyote_time = null
+jump_buffer_time = null
+max_hp = null
+attack_range = null
+attack_height_limit = null
+attack_cooldown = null
+invincibility_time = null
+knockback_resistance = null
+normal_skin = ExtResource("2_mdl7e")
+fire_skin = ExtResource("3_qu4a1")
+cam_shake_strength = null
+cam_shake_fade = null
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("1")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(29, 3)
+scale = Vector2(1.8, 1.8)
+sprite_frames = ExtResource("3_qu4a1")
+animation = &"hengon_idle_1"
+autoplay = "hengon_idle_1"
+offset = Vector2(0, -8)
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(0, -60)
+limit_left = 0
+limit_top = 0
+limit_right = 1584
+limit_bottom = 720
+limit_smoothed = true
+editor_draw_limits = true
+editor_draw_drag_margin = true
+
+[node name="SwordSound" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("6_70d11")
+volume_db = -6.0
+
+[node name="HurtSound" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("7_cw2d6")
+volume_db = -6.0

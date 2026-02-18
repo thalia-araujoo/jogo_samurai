@@ -1,0 +1,75 @@
+[gd_scene load_steps=5 format=3 uid="uid://bm84u3qrc226j"]
+
+[ext_resource type="Texture2D" uid="uid://dw3l74j47sliu" path="res://assets/backgrounds/menu_bg.png" id="1"]
+[ext_resource type="Script" uid="uid://bn5vn6jowhe16" path="res://scripts/MainMenu.gd" id="2"]
+[ext_resource type="Script" uid="uid://cjwh25b2tvv08" path="res://scripts/Audio.gd" id="3"]
+[ext_resource type="FontFile" uid="uid://diri75f8l103q" path="res://FONTS/samurai-shadow/SAMURAI SHADOW/SamuraiShadow.woff" id="3_ow34m"]
+
+[node name="Menu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2")
+
+[node name="BG" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_right = -5.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1")
+stretch_mode = 4
+
+[node name="Overlay" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0, 0, 0, 0.35)
+
+[node name="Center" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_top = 1.0
+offset_right = 3.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="Center"]
+layout_mode = 2
+theme_override_constants/separation = 14
+alignment = 1
+
+[node name="Title" type="Label" parent="Center/VBox"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_ow34m")
+text = "Hengon - O Executor de Demônios"
+horizontal_alignment = 1
+
+[node name="Start" type="Button" parent="Center/VBox"]
+custom_minimum_size = Vector2(280, 54)
+layout_mode = 2
+text = "Iniciar"
+
+[node name="Quit" type="Button" parent="Center/VBox"]
+custom_minimum_size = Vector2(280, 54)
+layout_mode = 2
+text = "Sair"
+
+[node name="Hint" type="Label" parent="Center/VBox"]
+layout_mode = 2
+text = "A/D: mover  W/↑: pular  J/Espaço: atacar    L: abrir/fechar inventário"
+horizontal_alignment = 1
+
+[node name="Audio" type="Node" parent="."]
+script = ExtResource("3")

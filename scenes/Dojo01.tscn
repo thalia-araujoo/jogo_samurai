@@ -1,0 +1,87 @@
+[gd_scene load_steps=14 format=3 uid="uid://b2cm7bnqlfsk8"]
+
+[ext_resource type="Script" uid="uid://djvoraj1avtdm" path="res://scripts/World.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://7vgpl8khaxae" path="res://assets/backgrounds/Village_bg.png" id="2_2cq8g"]
+[ext_resource type="PackedScene" uid="uid://booap5bl11sr2" path="res://scenes/Player.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://c6rpddhu341xt" path="res://scenes/HUD.tscn" id="6"]
+[ext_resource type="PackedScene" path="res://scenes/Audio.tscn" id="7"]
+[ext_resource type="AudioStream" uid="uid://b0tmyra8ypjuv" path="res://sounds/dojo_door_close.wav" id="7_2cq8g"]
+[ext_resource type="Script" uid="uid://bsd5u53ikwhjo" path="res://scenes/dojo_door.gd" id="8_hnppt"]
+[ext_resource type="AudioStream" uid="uid://cns58aokr2y1u" path="res://sounds/music.mp3" id="8_lmi3u"]
+[ext_resource type="AudioStream" uid="uid://c3mc27x0clw5p" path="res://sounds/ambient.mp3" id="9_udkes"]
+[ext_resource type="PackedScene" uid="uid://nuf5tbxvymp4" path="res://scenes/tutorial_hint.tscn" id="10_udkes"]
+
+[sub_resource type="RectangleShape2D" id="1"]
+size = Vector2(1653.5, 27)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hnppt"]
+size = Vector2(142.5, 242.125)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_udkes"]
+size = Vector2(18.5, 861)
+
+[node name="World" type="Node2D"]
+position = Vector2(3, 0)
+script = ExtResource("1")
+
+[node name="BG" type="Sprite2D" parent="." groups=["enemy"]]
+position = Vector2(796, 402)
+scale = Vector2(1.03971, 0.845703)
+texture = ExtResource("2_2cq8g")
+
+[node name="Ground" type="StaticBody2D" parent="."]
+position = Vector2(640, 520)
+
+[node name="GroundCol" type="CollisionShape2D" parent="Ground"]
+position = Vector2(138, 60)
+shape = SubResource("1")
+
+[node name="Player" parent="." instance=ExtResource("3")]
+position = Vector2(247, 510)
+
+[node name="HUD" parent="." instance=ExtResource("6")]
+
+[node name="Audio" parent="." instance=ExtResource("7")]
+
+[node name="HitParticles" type="GPUParticles2D" parent="."]
+emitting = false
+amount = 18
+lifetime = 0.25
+one_shot = true
+explosiveness = 1.0
+
+[node name="DojoDoor" type="Node2D" parent="."]
+script = ExtResource("8_hnppt")
+
+[node name="Area2D" type="Area2D" parent="DojoDoor"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DojoDoor/Area2D"]
+position = Vector2(1505, 438)
+shape = SubResource("RectangleShape2D_hnppt")
+
+[node name="DoorSound" type="AudioStreamPlayer2D" parent="DojoDoor"]
+stream = ExtResource("7_2cq8g")
+
+[node name="WorldMusic" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("8_lmi3u")
+volume_db = -8.0
+autoplay = true
+
+[node name="WorldAmbience" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("9_udkes")
+volume_db = -20.0
+autoplay = true
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="TutorialHint" parent="CanvasLayer" instance=ExtResource("10_udkes")]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(1586.25, 396.5)
+shape = SubResource("RectangleShape2D_udkes")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(-1, 401)
+shape = SubResource("RectangleShape2D_udkes")

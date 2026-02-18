@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3 uid="uid://b6irkc7ui8cfx"]
+
+[ext_resource type="Script" uid="uid://bg6al3qtpqkw8" path="res://scripts/Boss.gd" id="1_3hkci"]
+[ext_resource type="SpriteFrames" uid="uid://b6hgaciq5ciq5" path="res://scenes/Boss_Fase2.tres" id="2_xpasg"]
+
+[sub_resource type="CapsuleShape2D" id="1"]
+radius = 23.0
+height = 94.0
+
+[node name="Boss" type="CharacterBody2D" groups=["enemy"]]
+script = ExtResource("1_3hkci")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(1, 28)
+shape = SubResource("1")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(14, -5)
+scale = Vector2(1.5, 1.478)
+sprite_frames = ExtResource("2_xpasg")
+animation = &"ATTACK1"
+autoplay = "IDLE"
+offset = Vector2(0, -12)
